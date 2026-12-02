@@ -4,7 +4,7 @@ A Max patch that loads a YouTube video into Jitter with `jit.gl.web~`, routes it
 
 ## Watch the tutorial
 
-[![jit.gl.web~ YouTube tutorial](https://img.youtube.com/vi/2x3B5xqxctI/maxresdefault.jpg)](https://youtu.be/2x3B5xqxctI)
+[![jit.gl.web~ YouTube tutorial](images/thumbnail.jpg)](https://youtu.be/2x3B5xqxctI)
 
 ▶️ **[Watch on YouTube](https://youtu.be/2x3B5xqxctI)**
 
